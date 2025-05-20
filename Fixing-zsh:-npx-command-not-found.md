@@ -21,8 +21,6 @@ You can download and install Node.js (which includes npm and `npx`) from the off
 brew install node
 ```
 
----
-
 ### 2. Verify Installation
 
 After installation, confirm everything is working by running:
@@ -34,8 +32,6 @@ npm -v
 
 You should see version numbers as output.
 
----
-
 ### 3. Check if `npx` is Available
 
 Since `npx` is bundled with npm (v5.2+), check if it's available:
@@ -45,8 +41,6 @@ npx -v
 ```
 
 If this command fails, continue with the steps below.
-
----
 
 ### 4. Add npm to PATH (if necessary)
 
@@ -74,8 +68,6 @@ export PATH="$PATH:/path/to/npm/bin"
 ```bash
 source ~/.zshrc
 ```
-
----
 
 ## 🎉 Done!
 
